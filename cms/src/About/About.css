@@ -1,0 +1,11 @@
+.bot{
+    color: rgb(226, 232, 237);
+    justify-content: center;
+    cursor: pointer;
+    text-align: center;
+    padding: 8px 16px;
+    align-items: center;
+    background-color: black;
+    display: flex;
+
+}

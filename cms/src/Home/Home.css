@@ -1,0 +1,23 @@
+*{
+    background-color: aquamarine;
+    padding: 2px;
+    margin:2px;
+}
+h2{
+    
+    text-align:center;
+    color: rgb(180, 125, 14);
+}
+ 
+    
+
+h1{
+    background-color: lightsalmon;
+    text-align: center;
+    animation-duration: inherit;
+}
+h3{
+    text-align: center;
+}
+
+
